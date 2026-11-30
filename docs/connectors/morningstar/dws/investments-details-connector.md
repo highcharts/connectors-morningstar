@@ -82,7 +82,7 @@ const investmentsConnector = new HighchartsConnectors.MorningstarDWS.Investments
 ```
 
 Which parameters are accepted differs between endpoints, see
-[Morningstar’s Investment Details API] for the full list.
+[Morningstar’s Investment Details API](https://developer.morningstar.com/direct-web-services/documentation/direct-web-services/investment-details---managed-investments/overview) for the full list.
 
 ## Available data converters
 
@@ -131,8 +131,4 @@ demos:
 
 ## Morningstar API Reference
 
-For more details, see [Morningstar’s Investment Details API].
-
-<!-- Links -->
-[Morningstar’s Investment Details API]:
-https://developer.morningstar.com/direct-web-services/documentation/direct-web-services/investment-details---managed-investments/overview
+For more details, see [Morningstar’s Investment Details API](https://developer.morningstar.com/direct-web-services/documentation/direct-web-services/investment-details---managed-investments/overview).
